@@ -26,6 +26,8 @@ require("conform").setup({
     just = { "just" },
     coal = { "coal_fmt" },
     sql = { "sql_formatter" },
+    terraform = { "tofu_fmt" },
+    hcl = { "tofu_fmt" },
   },
   format_on_save = {
     timeout_ms = 500,
